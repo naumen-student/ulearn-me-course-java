@@ -6,16 +6,17 @@ public class Task01 {
 
         // TODO напишите здесь свою корректную реализацию этого метода, вместо сеществующей
 
-        return "здесь какая-то неправильная строка";
+        return "It's alive! It's alive!";
     }
 
     public static void main(String[] args) {
         // Здесь вы можете вручную протестировать ваше решение, вызывая реализуемый метод и смотря результат
         // например вот так:
-        /*
+
         String result = solution();
         System.out.println(result);
-         */
+
+
     }
 
 }
